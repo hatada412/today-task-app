@@ -1,0 +1,19 @@
+{
+  "name": "今日のタスク",
+  "short_name": "タスク",
+  "description": "毎日のやることを、すっきり見やすく管理します。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f3ee",
+  "theme_color": "#f6f3ee",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
